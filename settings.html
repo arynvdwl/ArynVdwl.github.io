@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — Arynvdwl</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link href="https://googleapis.com" rel="stylesheet">style.css">
+</head>
+<body>
+
+  <header>
+  <a href="index.html" class="logo">ARYNVDWL</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="settings.html" class="active">Settings</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Settings</h1>
+    <p>Customize contrast and line weight. Preferences save automatically.</p>
+
+    <div class="setting-row">
+      <label for="themeSelect">Monochrome Mode</label>
+      <select id="themeSelect">
+        <option value="dark">Black Background / White Text</option>
+        <option value="light">White Background / Black Text</option>
+      </select>
+    </div>
+
+    <div class="setting-row">
+      <label for="lineSelect">Line Thickness</label>
+      <select id="lineSelect">
+        <option value="1px">Hairline (1px)</option>
+        <option value="2px">Bold Line (2px)</option>
+        <option value="3px">Heavy Line (3px)</option>
+      </select>
+    </div>
+
+    <br>
+    <button id="resetBtn" class="btn">Reset Default</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
